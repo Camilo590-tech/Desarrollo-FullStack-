@@ -1,0 +1,15 @@
+# ===== React =====
+frontend/node_modules
+frontend/build
+frontend/.env
+
+# ===== Spring Boot =====
+mvsc-producto/target
+mvsc-producto/.idea
+mvsc-producto/.classpath
+mvsc-producto/.project
+mvsc-producto/.settings
+
+# ===== General =====
+.DS_Store
+.env
