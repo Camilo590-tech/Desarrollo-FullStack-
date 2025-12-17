@@ -1,0 +1,9 @@
+
+INSERT INTO productos (nombre, descripcion, precio, cantidad_stock) VALUES
+('Telefono', 'azul rey', 3.00, 5),
+('Tv', 'Negro', 130.00, 10),
+('Radio', 'FM y AM', 15.00, 2),
+('Cidar', 'Rin 29', 850.00, 2),
+('Laptop', 'Laptop gris', 50.00, 4),
+('Audifonos', 'Audifonos inalambricos', 10.00, 8),
+('mouse', 'usb', 7.00, 2);
